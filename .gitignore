@@ -1,0 +1,17 @@
+# PyCharm / IDE
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 归档压缩包（可重新打包）
+archive/*.zip
+
+# 系统
+.DS_Store
+Thumbs.db
