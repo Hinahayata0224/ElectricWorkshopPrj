@@ -1,0 +1,42 @@
+{
+  "timestamp": "2025-10-11T21:01:26.751720",
+  "computation_time": 122.46955680847168,
+  "n_scenarios": 15,
+  "optimal_locations": [
+    6,
+    3,
+    5
+  ],
+  "optimal_capacities": [
+    1.96,
+    1.07,
+    1.29
+  ],
+  "optimal_types": [
+    "pv",
+    "wind",
+    "pv"
+  ],
+  "dg_configs": [
+    [
+      6,
+      1.96,
+      "pv"
+    ],
+    [
+      3,
+      1.07,
+      "wind"
+    ],
+    [
+      5,
+      1.29,
+      "pv"
+    ]
+  ],
+  "optimization_history": {
+    "algorithm": "Robust_PSO",
+    "computation_time": 122.46955680847168,
+    "optimal_value": 0.9805614082462343
+  }
+}
